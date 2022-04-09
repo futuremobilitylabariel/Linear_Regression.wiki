@@ -1,3 +1,3 @@
-Welcome to the Linear_Regression wiki!
+# Welcome to the Linear_Regression wiki!
 
-This Code Biuld Zones Liniar Regressins
+## # This Code Biuld Zones Liniar Regressins
