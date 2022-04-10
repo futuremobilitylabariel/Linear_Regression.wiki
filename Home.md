@@ -1,5 +1,4 @@
-# Welcome to the Linear_Regression wiki!
-
+# Python Script Wiki
 
 ## # Tamplate of  google sheet Decoument
 
